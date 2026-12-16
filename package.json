@@ -1,7 +1,7 @@
 {
   "name": "@clearfeed-ai/html-to-mrkdwn-ts",
   "description": "Fast HTML to Slack flavored mrkdwn",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "license": "MIT",
@@ -14,7 +14,7 @@
   },
   "homepage": "https://github.com/clearfeed/html-to-mrkdwn-ts#readme",
   "engines": {
-    "node": ">=14.0.0"
+    "node": "22.x"
   },
   "files": [
     "README.md",
@@ -44,9 +44,10 @@
   },
   "dependencies": {
     "@clearfeed-ai/node-html-markdown": "^1.4.4",
-    "node-html-parser": "^6.1.1"
+    "node-html-parser": "^9.0.22"
   },
   "resolutions": {
+    "@clearfeed-ai/node-html-markdown/node-html-parser": "^9.0.22",
     "minimatch": "^9.0.7"
   }
 }
